@@ -23,17 +23,35 @@ public class Users {
 
     private String email;
 
+    private String otp;
+
     private int total_accounts;
+    private String token;
     @CreationTimestamp
     private Date created_at;
     @UpdateTimestamp
     private Date updated_at;
     public Users(){}
-    public Users(String username,String phone_no,String email, int total_accounts){
+    public Users(String username,String phone_no,String email, int total_accounts,String otp,String token){
         this.username = username;
         this.phone_no = phone_no;
         this.email = email;
+        this.otp = otp;
+        this.total_accounts = total_accounts;
+        this.token = token;
 
+    }
+    public String getToken(){
+        return token;
+    }
+    public void setToken(String token){
+        this.token = token;
+    }
+    public String getOtp(){
+        return otp;
+    }
+    public  void setOtp(String otp){
+        this.otp = otp;
     }
     public String getId(){
         return Id;

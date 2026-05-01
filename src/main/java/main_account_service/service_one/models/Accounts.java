@@ -32,6 +32,17 @@ public class Accounts {
     @SoftDelete
     private Date deleted_at;
 
+    public Accounts(){}
+    public Accounts(String id, String name, String account_no, String ifsc_code, String pin_code, BigDecimal balance) {
+        this.Id = id;
+        this.name = name;
+        this.account_no = account_no;
+        this.ifsc_code = ifsc_code;
+        this.pin_code = pin_code;
+        this.balance = balance;
+        this.created_at = new Date();
+        this.updated_at = new Date();
+    }
 
     public String getId(){
         return Id;
